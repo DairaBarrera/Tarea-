@@ -1,0 +1,42 @@
+/* Fondo de la página */
+body {
+    font-family: Arial;
+    background-color: #151111;
+    text-align: center;
+}
+
+/* Título */
+h1 {
+    color: #f55ec3;
+}
+
+/* Tabla */
+table {
+    margin: auto; /* Centra la tabla */
+    border-collapse: collapse;
+    width: 60%;
+    background-color: rgb(9, 9, 9);
+}
+
+/* Bordes de la tabla */
+th, td {
+    border: 1px solid rgb(6, 4, 4);
+    padding: 10px;
+}
+
+/* Encabezados */
+th {
+    background-color: #f8387e;
+}
+
+/* Imágenes */
+img {
+    width: 600px; /* Tamaño de imagen */
+    border-radius: 15px; /* Bordes redondeados */
+ 
+ link-pelicula   {
+    color:#f55ec3;
+    text-decoration: none;
+
+    }
+}
